@@ -8,6 +8,10 @@ This project demonstrates how two peers can securely exchange messages over a ne
 > This project is for **learning** and **experimentation**. It is **not** secure enough for real-world use, since RSA-1024 and direct encryption of messages have practical limitations.
 
 ---
+Here is a demonstration on the chat working, on the left is my personal computer on the right is my home lab server:
+
+<img width="1893" height="351" alt="chat" src="https://github.com/user-attachments/assets/5b409602-cdeb-4f1d-baa7-350471cce958" />
+
 
 ## 🧠 Learning Objectives
 
@@ -64,6 +68,10 @@ In another terminal (or another machine on the same network):
 ```bash
 python3 chat.py --connect --peer-ip 127.0.0.0 --port 2424 -n "Bob"
 ```
+
+#### For more information use --help 
+<img width="815" height="424" alt="help" src="https://github.com/user-attachments/assets/774c577e-ceb2-4da8-ba3f-5b020bdee2f6" />
+
 
 Now you have an encrypted chat between Alice and Bob 🕵️‍♂️
 
